@@ -1,0 +1,210 @@
+{
+  "crude_ex_spr": {
+    "label": "Commercial crude oil (excl. SPR)",
+    "weekly_code": "WCESTUS1",
+    "monthly_code": "MCESTUS1",
+    "first_month": "2005-01",
+    "last_month": "2026-09",
+    "median_abs_weekly_change_kb": 2918.0,
+    "gap_in_weeks_of_movement": 1.21,
+    "full": {
+      "months": 261,
+      "mean_gap_kb": 440.1,
+      "median_abs_gap_kb": 3523.1,
+      "p90_abs_gap_kb": 7731.0,
+      "median_abs_gap_pct": 0.87,
+      "share_monthly_above_weekly": 0.552,
+      "median_abs_monthly_change_kb": 8601.0,
+      "median_abs_change_error_kb": 2928.3,
+      "change_error_to_change_ratio": 0.34,
+      "share_change_sign_disagrees": 0.112,
+      "median_abs_gap_nearest_kb": 3198.0
+    },
+    "bias_correction": {
+      "lag_months": 3,
+      "window_months": 12,
+      "months_tested": 247,
+      "median_abs_err_raw_kb": 3538.3,
+      "median_abs_err_corrected_kb": 3208.8,
+      "share_months_corrected_better": 0.53,
+      "error_cut_pct": 9.3
+    },
+    "recent": {
+      "months": 60,
+      "mean_gap_kb": -2757.3,
+      "median_abs_gap_kb": 3840.0,
+      "p90_abs_gap_kb": 7747.9,
+      "median_abs_gap_pct": 0.89,
+      "share_monthly_above_weekly": 0.283,
+      "median_abs_monthly_change_kb": 7852.0,
+      "median_abs_change_error_kb": 3188.8,
+      "change_error_to_change_ratio": 0.406,
+      "share_change_sign_disagrees": 0.15,
+      "median_abs_gap_nearest_kb": 3453.0
+    },
+    "yearly": {
+      "years": 22,
+      "years_mean_gap_positive": 13,
+      "latest_year": "2026",
+      "latest_year_months": 9,
+      "latest_year_mean_gap_kb": -6654.7,
+      "latest_year_share_monthly_above": 0.111
+    }
+  },
+  "gasoline": {
+    "label": "Total motor gasoline",
+    "weekly_code": "WGTSTUS1",
+    "monthly_code": "MGTSTUS1",
+    "first_month": "2005-01",
+    "last_month": "2026-09",
+    "median_abs_weekly_change_kb": 1843.5,
+    "gap_in_weeks_of_movement": 1.31,
+    "full": {
+      "months": 261,
+      "mean_gap_kb": 2136.0,
+      "median_abs_gap_kb": 2419.4,
+      "p90_abs_gap_kb": 5004.6,
+      "median_abs_gap_pct": 1.07,
+      "share_monthly_above_weekly": 0.839,
+      "median_abs_monthly_change_kb": 5539.0,
+      "median_abs_change_error_kb": 1823.4,
+      "change_error_to_change_ratio": 0.329,
+      "share_change_sign_disagrees": 0.085,
+      "median_abs_gap_nearest_kb": 2291.0
+    },
+    "bias_correction": {
+      "lag_months": 3,
+      "window_months": 12,
+      "months_tested": 247,
+      "median_abs_err_raw_kb": 2438.3,
+      "median_abs_err_corrected_kb": 1547.6,
+      "share_months_corrected_better": 0.688,
+      "error_cut_pct": 36.5
+    },
+    "recent": {
+      "months": 60,
+      "mean_gap_kb": 2210.0,
+      "median_abs_gap_kb": 2401.8,
+      "p90_abs_gap_kb": 4864.3,
+      "median_abs_gap_pct": 1.01,
+      "share_monthly_above_weekly": 0.9,
+      "median_abs_monthly_change_kb": 6897.5,
+      "median_abs_change_error_kb": 1479.4,
+      "change_error_to_change_ratio": 0.214,
+      "share_change_sign_disagrees": 0.067,
+      "median_abs_gap_nearest_kb": 1980.0
+    },
+    "yearly": {
+      "years": 22,
+      "years_mean_gap_positive": 21,
+      "latest_year": "2026",
+      "latest_year_months": 9,
+      "latest_year_mean_gap_kb": 3234.1,
+      "latest_year_share_monthly_above": 1.0
+    }
+  },
+  "distillate": {
+    "label": "Distillate fuel oil",
+    "weekly_code": "WDISTUS1",
+    "monthly_code": "MDISTUS1",
+    "first_month": "2005-01",
+    "last_month": "2026-09",
+    "median_abs_weekly_change_kb": 1589.0,
+    "gap_in_weeks_of_movement": 1.55,
+    "full": {
+      "months": 261,
+      "mean_gap_kb": 2135.0,
+      "median_abs_gap_kb": 2456.0,
+      "p90_abs_gap_kb": 5588.6,
+      "median_abs_gap_pct": 1.81,
+      "share_monthly_above_weekly": 0.808,
+      "median_abs_monthly_change_kb": 3885.0,
+      "median_abs_change_error_kb": 2278.0,
+      "change_error_to_change_ratio": 0.586,
+      "share_change_sign_disagrees": 0.2,
+      "median_abs_gap_nearest_kb": 2199.0
+    },
+    "bias_correction": {
+      "lag_months": 3,
+      "window_months": 12,
+      "months_tested": 247,
+      "median_abs_err_raw_kb": 2356.0,
+      "median_abs_err_corrected_kb": 1593.1,
+      "share_months_corrected_better": 0.619,
+      "error_cut_pct": 32.4
+    },
+    "recent": {
+      "months": 60,
+      "mean_gap_kb": 2278.9,
+      "median_abs_gap_kb": 2436.6,
+      "p90_abs_gap_kb": 5071.6,
+      "median_abs_gap_pct": 2.0,
+      "share_monthly_above_weekly": 0.917,
+      "median_abs_monthly_change_kb": 3378.5,
+      "median_abs_change_error_kb": 2187.9,
+      "change_error_to_change_ratio": 0.648,
+      "share_change_sign_disagrees": 0.25,
+      "median_abs_gap_nearest_kb": 1751.0
+    },
+    "yearly": {
+      "years": 22,
+      "years_mean_gap_positive": 21,
+      "latest_year": "2026",
+      "latest_year_months": 9,
+      "latest_year_mean_gap_kb": 1987.2,
+      "latest_year_share_monthly_above": 1.0
+    }
+  },
+  "spr_control": {
+    "label": "Strategic Petroleum Reserve (control)",
+    "weekly_code": "WCSSTUS1",
+    "monthly_code": "MCSSTUS1",
+    "first_month": "2005-01",
+    "last_month": "2026-09",
+    "median_abs_weekly_change_kb": 2.5,
+    "gap_in_weeks_of_movement": 1.04,
+    "full": {
+      "months": 261,
+      "mean_gap_kb": 4.0,
+      "median_abs_gap_kb": 2.6,
+      "p90_abs_gap_kb": 504.3,
+      "median_abs_gap_pct": 0.0,
+      "share_monthly_above_weekly": 0.364,
+      "median_abs_monthly_change_kb": 480.0,
+      "median_abs_change_error_kb": 61.9,
+      "change_error_to_change_ratio": 0.129,
+      "share_change_sign_disagrees": 0.081,
+      "median_abs_gap_nearest_kb": 2.0
+    },
+    "bias_correction": {
+      "lag_months": 3,
+      "window_months": 12,
+      "months_tested": 247,
+      "median_abs_err_raw_kb": 2.0,
+      "median_abs_err_corrected_kb": 95.6,
+      "share_months_corrected_better": 0.279,
+      "error_cut_pct": -4680.0
+    },
+    "recent": {
+      "months": 60,
+      "mean_gap_kb": 85.6,
+      "median_abs_gap_kb": 123.4,
+      "p90_abs_gap_kb": 679.1,
+      "median_abs_gap_pct": 0.03,
+      "share_monthly_above_weekly": 0.6,
+      "median_abs_monthly_change_kb": 2979.5,
+      "median_abs_change_error_kb": 150.4,
+      "change_error_to_change_ratio": 0.05,
+      "share_change_sign_disagrees": 0.033,
+      "median_abs_gap_nearest_kb": 248.5
+    },
+    "yearly": {
+      "years": 22,
+      "years_mean_gap_positive": 14,
+      "latest_year": "2026",
+      "latest_year_months": 9,
+      "latest_year_mean_gap_kb": 232.8,
+      "latest_year_share_monthly_above": 0.778
+    }
+  }
+}
